@@ -23,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     env:
       TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      BUCKET: s3://noriumx-downloads/beholder
+      AWS_ENDPOINT_URL: ${{ vars.R2_ENDPOINT }}
+      AWS_DEFAULT_REGION: auto
     steps:
       - uses: actions/checkout@v7
         with:
@@ -40,9 +43,26 @@ jobs:
         run: |
           python3 -B -m unittest discover -s scripts
           python3 scripts/update.py "$TAG" "$RUNNER_TEMP/assets"
+
+      - name: Copy the release to downloads.noriumx.org
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          test -n "$AWS_ENDPOINT_URL"
+          aws s3 cp "$RUNNER_TEMP/assets" "$BUCKET/$TAG" --recursive --cache-control "public, max-age=31536000, immutable"
+
+      - name: Publish the links and the cask
+        run: |
           git add Casks/beholder.rb README.md "updates/${TAG%%-*}.json"
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "chore(tap): publish $TAG"
           git push origin HEAD:main
+
+      - name: Offer the update to the apps
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: aws s3 cp "updates/${TAG%%-*}.json" "$BUCKET/" --content-type application/json --cache-control no-cache

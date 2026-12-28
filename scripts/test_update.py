@@ -43,7 +43,7 @@ class ReleaseTest(unittest.TestCase):
 
     def test_legacy_cask_switches_only_after_both_dmgs_are_available(self):
         legacy = re.sub(r'(?m)^  version "[^"]+"$', '  version "1.7.0"', self.cask.read_text())
-        legacy = legacy.replace("homebrew-tap/releases/download/macos-v", "beholder/releases/download/v")
+        legacy = legacy.replace("downloads.noriumx.org/beholder/", "github.com/JavierGaMa/homebrew-tap/releases/download/")
         self.cask.write_text(legacy)
         self.add_apk("0.6.1")
         update("android-v0.6.1", self.assets)
@@ -63,9 +63,9 @@ class ReleaseTest(unittest.TestCase):
         cask = self.cask.read_text()
         self.assertIn('version "1.7.1"', cask)
         self.assertIn(
-            "homebrew-tap/releases/download/macos-v#{version}/Beholder_#{version}_#{arch}.dmg", cask
+            "https://downloads.noriumx.org/beholder/macos-v#{version}/Beholder_#{version}_#{arch}.dmg", cask
         )
-        self.assertNotIn("beholder/releases/download/", cask)
+        self.assertNotIn("/releases/download/", cask)
 
     def test_independent_channels_and_homebrew_checksums(self):
         self.add_mac("aarch64")
@@ -74,7 +74,7 @@ class ReleaseTest(unittest.TestCase):
         cask = self.cask.read_text()
         mac = self.mac.read_text()
         self.assertIn('version "1.10.0"', cask)
-        self.assertIn("homebrew-tap/releases/download/macos-v#{version}", cask)
+        self.assertIn("downloads.noriumx.org/beholder/macos-v#{version}", cask)
         for arch, platform, field in (
             ("aarch64", "darwin-aarch64", "arm"),
             ("x64", "darwin-x86_64", "intel"),
