@@ -21,6 +21,7 @@ jobs:
   update:
     if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
     runs-on: ubuntu-latest
+    environment: beholder
     env:
       TAG: ${{ inputs.tag || github.event.release.tag_name }}
       BUCKET: s3://noriumx-downloads/beholder

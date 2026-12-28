@@ -44,4 +44,4 @@ See [all releases](https://github.com/NoriumX/homebrew-tap/releases) for older b
 
 The **Update downloads** workflow copies each stable release to `downloads.noriumx.org`, then refreshes the download links and the corresponding manifest. macOS releases also update the cask checksums. Versions up to macOS 1.7.2 and Android 0.6.1 read the manifests in `updates/`, so keep both places. To retry after a failure, run that workflow on `main` with the public tag, such as `macos-v1.7.1` or `android-v0.6.1`.
 
-The upload needs the repository variable `R2_ENDPOINT` and the secrets `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`, from an R2 token limited to **Object Read & Write** on the `noriumx-downloads` bucket.
+The upload needs the repository variable `R2_ENDPOINT` and, in the `beholder` environment, the secrets `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`, from an R2 token limited to **Object Read & Write** on the `noriumx-downloads` bucket.
