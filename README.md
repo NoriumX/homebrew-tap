@@ -4,7 +4,7 @@ Download Beholder for macOS or Android here or from [apps.noriumx.org](https://a
 
 ## macOS
 
-**macOS downloads** 1.7.2 · [Apple Silicon](https://downloads.noriumx.org/beholder/macos-v1.7.2/Beholder_1.7.2_aarch64.dmg) · [Intel](https://downloads.noriumx.org/beholder/macos-v1.7.2/Beholder_1.7.2_x64.dmg)
+**macOS downloads** 1.8.0 · [Apple Silicon](https://downloads.noriumx.org/beholder/macos-v1.8.0/Beholder_1.8.0_aarch64.dmg) · [Intel](https://downloads.noriumx.org/beholder/macos-v1.8.0/Beholder_1.8.0_x64.dmg)
 
 to use 
 ```bash

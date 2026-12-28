@@ -1,13 +1,13 @@
 {
-  "version": "1.7.2",
+  "version": "1.8.0",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://downloads.noriumx.org/beholder/macos-v1.7.2/Beholder_1.7.2_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckVWK01aeW9BTDZPM0NJS3FjRHdtZ0pmZVErOHFFNks0NmtQYkJycFB5LzZ5a2l1LzdZUUFzblNhL2NZM0E2SXJRc1lkNlhtV1dZMU5yblFiazRKRkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTExCWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpYMHo3Y1BJclR3K1ZxZldEWVpvZlhOa3lTdmVWZkNDWDFBbXBoNVF6Rzh0eGk0Mzl3ckE5VDF1MXc3aHFoalh4d3RNaUQxRzFxUWQ0TFZ0bHVaTGVDUT09Cg=="
+      "url": "https://downloads.noriumx.org/beholder/macos-v1.8.0/Beholder_1.8.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckx4a3hlQVpVR2JrSlFORzFaSms1b29CTHhPTit4MUZCY09BckJnRWRScVdBdGQzZWY2SjdDdFVSQndTN0lQT2RtWURhWkVDT2dJbmxFVEFxMmMxV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk0NTE5CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpqcFNsbkQwbkUwNGYwUkRselYxcmFFQTJRd2pLYnVaTWN6MWdBNHVlY0htLzBUSTVzK1h2ZEFHYnhZeVlyRWtoaTR3UFFoZWUvTlkvZ004c2dGYU5Cdz09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://downloads.noriumx.org/beholder/macos-v1.7.2/Beholder_1.7.2_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckYvdHVzR0VjcHVNSkZKK3NwRUllWWlBbTlyT1EvSU9zN2dDcVNuenlRQ0YwUDJYRmowQUMrNnJHdml1Uk1Bc0ZHd2xJbEpIeFhmd1kwM0ROVEVnN1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTExMTIyCWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpEQ3BYSy9SR2pXMjVZVEtxaGFpa3NrY1BlM2U1ZTBuVFhWeHVWd3hXL3k4ZnEyVkU5THNLaGpFbXUxd2VVc1JlMVYxSDNWU1NaMU1VcDBqQ3I1eHhCQT09Cg=="
+      "url": "https://downloads.noriumx.org/beholder/macos-v1.8.0/Beholder_1.8.0_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpck5aNWFSV3NSZCtjeEdJRmZ3ejZpU2ZQR2h1c21pWVRxSTA2a254aEJ1RW5GbnpZNkZ3cjNHMXFvNHpJZW8zbDM0bm1PdEgwL0poczVOTDdrWmpDMFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDkzNDM5CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpvUStXVnNpeU5vWDhMMzFsRC9QY08zUzU2Nk4xeHEzWUlrQW5hVnRsQWdlZHBMMGVoaU9VNW50V1NIckQyZlFiRnQvUlIxZ3NzNHN6emF6d0VxYlpDdz09Cg=="
     }
   }
 }

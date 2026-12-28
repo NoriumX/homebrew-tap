@@ -1,9 +1,9 @@
 cask "beholder" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.7.2"
-  sha256 arm:   "ef43d1bc1990490389d1c9762db751b4e3804a738cdb9bd27d26f7df40b96103",
-         intel: "5f26cdb951442df76bf89efb8358e38d974425a8469869ea63c38170d27a181c"
+  version "1.8.0"
+  sha256 arm:   "3ccf2a4b4240dc4a8dfe943cf43cbf9729ea82aea77c447f3e415200f643566f",
+         intel: "ce37c2f55d9a45610c0e04d438b79a9bc6660ba428f319bc9a008debc87a3991"
 
   url "https://downloads.noriumx.org/beholder/macos-v#{version}/Beholder_#{version}_#{arch}.dmg"
   name "Beholder"
