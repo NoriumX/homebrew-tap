@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://downloads.noriumx.org/beholder/macos-v1.9.0/Beholder_1.9.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckJPWS9zaGJhYVFqalNWWksxVWRzVFJCVTE0S3FHdGo5NGZkeFh0L002dzRsc1Fldzd0RXhKUXpHbEdqZTFHL3l6dG1VUFhtaFVTZlhVT1VWRGZ1QVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA2MjI1CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negp6UmUzOFBTeERpcUpFWk5sWmVZVU1oRDY0V1pMR1pxdENEVEZWcVpTWFNnOVBFRzNRRGxQS2JVeFpzNE0yd1QxNVBrN1ZnZmFJQjF6Vi9hYUVoTWVCdz09Cg=="
+      "url": "https://downloads.noriumx.org/beholder/macos-v1.10.0/Beholder_1.10.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpclBCaXBUSStHL3UzTWRJRkNnUkF0ckMxeldqeEp3ZWVzNXZheWh3cUNrbG5PYXJvSjc3VU4rU0FBcVJWUHJORWdQYVhwQk9tVkZGZGQwd0o1L2xUL3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc1MDY2CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpyTVNOWmcrV2VOL2Exck1DbUJTYWFIMFFGa3pDN0dqWTRkNWpPMTZTOFVWQ0RHd1QzVEZ5RW04OHlaL0VZRW1ZQU40eWhlQlYwaFN5emV1UUxueDFBUT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://downloads.noriumx.org/beholder/macos-v1.9.0/Beholder_1.9.0_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpckU5b2hlTUNWYXljQnJieUh1UGJsVlkzZDZYamFnb3JDSDNMaTVZV3JjQUlweGRxcktwbmF3c0N6cFF1bHNOalJia3dVb05FMXBNTGdCV3BZM1diQ0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA2NTc0CWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpwRUE0ZGpnemFFbGh2SUl3cDJUak5TbmpET0NLaGlkVThneGZTMmhjZUpGS2ZFWHBTQTBGdWV1U1FBV2NYZ2IxLzdNSy8vWVlxdXFGTStGNWpFOEREdz09Cg=="
+      "url": "https://downloads.noriumx.org/beholder/macos-v1.10.0/Beholder_1.10.0_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZTNRbDR3VzZpclA3ZndjdGw4WmFaL0ppOHFkNXgvbG5rNFA5VUN6ZEhnOEZRVkg5eVUwOWxMWlFCUjIrQXU1YWNMNnMyeDE2QmNSK0dTcWMrS1hUSFpPanlWT2tnZ1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc2NTEwCWZpbGU6QmVob2xkZXIuYXBwLnRhci5negpxYjY1ZHFSeUlwUnlpM3c0ZHcwK3IweFlKc0trWDdlYnpBK1paZVIxdlkzRUdVM3JNMXlmYW1mZ2hNOHRXazNqQjAzSzQ1blZFWnpZZGtzckJHZG5Cdz09Cg=="
     }
   }
 }
